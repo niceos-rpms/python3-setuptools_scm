@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-setuptools_scm:python3-setuptools_scm:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3",
+      "python3-devel",
+      "python3-libs",
+      "python3-packaging",
+      "python3-setuptools"
+    ],
+    "Requires": [
+      "python3",
+      "python3-libs",
+      "python3-setuptools"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/setuptools_scm@8.1.0",
+    "purl_rpm": "pkg:rpm/python3-setuptools_scm@8.1.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "setuptools_scm",
+      "version": "8.1.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "591ace495e821344b45cca22d6ae98b84298d5a9ed0c817ca2ea4fd5e6222927",
+  "metadata_format": 2,
+  "package_dir": "python3-setuptools_scm",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-setuptools_scm.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "setuptools_scm-8.1.0.tar.gz",
+        "gost12": "10926e8a67ae54e449ece97c8ace1ebeb13c0ab85a63247be0df180c5fd22fcb",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "setuptools_scm-8.1.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/s/setuptools_scm/setuptools_scm-8.1.0.tar.gz",
+        "sha256": "42dea1b65771cba93b7a515d65a65d8246e560768a66b9106a592c8e7f26c8a7",
+        "size": 76465,
+        "token": "https://files.pythonhosted.org/packages/source/s/setuptools_scm/setuptools_scm-8.1.0.tar.gz",
+        "wanted": "setuptools_scm-8.1.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "8.1.0-1",
+    "gost12": "33572d41236a9436690e4e97179cc4690e7741d826a617923847f6db1ad66401",
+    "license": "MIT",
+    "name_tag": "python3-setuptools_scm",
+    "preprocessed_sha256": "38299ca055152e3f61187ece5cc5ca38d80af1caa003aa7ee5fc963146e1fb18",
+    "release": "1",
+    "sha256": "b924aa640a19dddc997f3877893a808cea831d4169d4c3245f9890f0841f6ef2",
+    "summary": "A utility for managing Python package versions using version control systems",
+    "url": "https://pypi.python.org/pypi/setuptools_scm",
+    "version": "8.1.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.python.org"
+    ]
+  }
+}

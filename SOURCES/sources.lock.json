@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "setuptools_scm-8.1.0.tar.gz",
+      "gost12": "10926e8a67ae54e449ece97c8ace1ebeb13c0ab85a63247be0df180c5fd22fcb",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "setuptools_scm-8.1.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/s/setuptools_scm/setuptools_scm-8.1.0.tar.gz",
+      "sha256": "42dea1b65771cba93b7a515d65a65d8246e560768a66b9106a592c8e7f26c8a7",
+      "size": 76465,
+      "token": "https://files.pythonhosted.org/packages/source/s/setuptools_scm/setuptools_scm-8.1.0.tar.gz",
+      "wanted": "setuptools_scm-8.1.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-setuptools_scm",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "8.1.0-1",
+    "name": "python3-setuptools_scm",
+    "release": "1",
+    "version": "8.1.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-setuptools_scm.spec",
+    "gost12": "33572d41236a9436690e4e97179cc4690e7741d826a617923847f6db1ad66401",
+    "preprocessed_sha256": "38299ca055152e3f61187ece5cc5ca38d80af1caa003aa7ee5fc963146e1fb18",
+    "sha256": "b924aa640a19dddc997f3877893a808cea831d4169d4c3245f9890f0841f6ef2"
+  }
+}
